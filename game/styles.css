@@ -1,0 +1,45 @@
+/* Koi Pond — Spot the Difference: page chrome around the game canvas.
+   The game itself paints everything on the canvas; this only centres it
+   on a calm dark page and keeps it readable at any window size. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #16222e;
+  color: #fdf6e3;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px;
+}
+
+#game {
+  width: min(1280px, 100%);
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+  cursor: crosshair;
+  background: #22303f;
+}
+
+.fallback {
+  max-width: 640px;
+  margin: 0;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #b8c7d6;
+}
